@@ -4,7 +4,7 @@ title = "Sub-T Dashboard"
 image = "norway.png"
 alt = "Sub-T Dashboard"
 color = "#00205B"
-link1 = "https://jonathanjkent.shinyapps.io/subT_demo/"
+link1 = "https://jonathanjkent.shinyapps.io/subT/"
 link2 = ""
 
 +++
